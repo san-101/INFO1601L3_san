@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Instagram Layout</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<style>
+	/* BODY */
+body{
+    width:100%;
+    margin:0;
+    padding:0;
+    background-color:#fafafa;
+}
+
+/* NAVBAR */
+.navbar{
+    display:inline-block;
+    background-color:white;
+    width:100%;
+    height:54px;
+    border-bottom:1px solid #e5e5e5;
+}
+
+/* INSTAGRAM IMAGE */
+.instagram{
+    height:40px;
+    position:relative;
+}
+
+/* SEARCH BOX */
+.search{
+    height:25px;
+    position:relative;
+    width:30vw;
+    left:35vw;
+    right:35vw;
+    background-color:#fafafa;
+    text-align:center;
+    border:1px solid #b5b5b5;
+    border-radius:3px;
+}
+
+/* ACTION IMAGE */
+.actions{
+    height:40px;
+    position:relative;
+    right:0;
+}
+
+/* STORIES */
+.stories{
+    height:90px;
+    width:70vw;
+    margin-top:-5px;
+    margin-left:auto;
+    margin-right:auto;
+    border:1px solid #b5b5b5;
+    border-radius:2px;
+    padding-left:30px;
+}
+
+/* USER */
+.user{
+    width:18%;
+    display:inline-block;
+}
+
+/* USER PARAGRAPH */
+.user p{
+    text-align:center;
+    margin:0;
+    font-family:"Lucida Sans Unicode";
+    font-weight:100;
+    font-size:smaller;
+}
+
+/* USER IMAGE */
+.user img{
+    margin-top:5px;
+    border-radius:50%;
+    border:4px double #b5b5b5;
+    width:56px;
+    height:56px;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* POST */
+.post{
+    border:1px solid #b5b5b5;
+    border-radius:2px;
+    height:60vh;
+    width:560px;
+    margin-left:119px;
+    margin-right:119px;
+    margin-top:10px;
+}
+
+/* POST HEADER */
+.post-header{
+    background-color:white;
+    height:50px;
+    width:inherit;
+    padding:5px;
+    border-bottom:1px solid #b5b5b5;
+    box-sizing:border-box;
+}
+</style>
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+    <img src="instagram.png" class="instagram">
+
+    <input type="text" class="search" placeholder="search">
+
+    <img src="actions.png" class="actions">
+</div>
+
+
+<!-- STORIES SECTION -->
+<div class="stories">
+
+    <div class="user">
+        <img src="user1.jpg">
+        <p>Elma</p>
+    </div>
+
+    <div class="user">
+        <img src="user2.jpg">
+        <p>Betty</p>
+    </div>
+
+    <div class="user">
+        <img src="user3.jpg">
+        <p>Sandra</p>
+    </div>
+
+    <div class="user">
+        <img src="user4.jpg">
+        <p>Dolores</p>
+    </div>
+
+    <div class="user">
+        <img src="user5.jpg">
+        <p>Karen</p>
+    </div>
+
+</div>
+
+
+<!-- POST -->
+<div class="post">
+
+    <div class="post-header">
+        Elma
+    </div>
+
+    <img src="post.jpg" width="100%">
+
+</div>
+
+</body>
+</html>
+
+
+<!--<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>repl.it</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <style>
+	.bold{
+	font-weight: bold;
+	}
+
+	h2{
+	text-align: center;
+	text-decoration: underline overline solid black;
+	}
+
+	p{
+	text-align: justify;
+	width:50vw;
+	margin-left: auto;
+	margin-right: auto;
+	}
+
+	section{
+	border-bottom: 5px solid black;
+	height: 40vh;
+	overflow-y:scroll
+	}
+
+	#section1::before{
+	background-image: url("https://images.unsplash.com/reserve/LJIZlzHgQ7WPSh5KVTCB_Typewriter.jpg?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=800&q=80");
+	background-size: stretch;
+	background-position: center;
+	content: "";
+	position: absolute;
+	width:100%;
+	height: 40vh;
+	z-index: -2;
+	opacity: 0.3;
+	}
+
+	#section2{
+	padding: 2em;
+	color: white;
+	background: rgb(131,58,180);
+	background: linear-gradient(90deg, rgba(131,58,180,1) 0%, rgba(29,211,253,1) 50%, rgba(252,176,69,1) 100%);
+	}
+
+	p:hover{
+	outline: 2px double red;
+
+	div{
+		width: 400px;
+		height: 300px;
+		margin-left: auto;
+		margin-right: auto;
+		margin-top: auto;
+		margin-bottom: auto;
+		background-color: white;
+		color: black;
+		text-align: center;
+		box-shadow:  0 8px 16px 0 rgba(0,0,0,0.2);
+		border-radius:4px;
+		padding: 5px;
+		}
+
+		div> h2{
+		text-decoration: none;
+		}
+	
+</style>
+  </head>
+  <body>
+    <section id="section1">
+              <p>
+                    Why won't students come to labs? This is something I always ponder. 
+                    After unprepared students write exams, They watch their marks in wonder. 
+              </p>
+               <p>
+                   Why won't students come to labs? What is more important than class? 
+                   How can you be a student if you don't even try to pass?
+               </p> 
+                <p>
+                   Why won't students come to labs? It happens all the time. 
+                   If you came to labs, you'd know what to do. But you would rather duck and go lime.
+               </p>
+               <p>
+                  Why won't students come to labs? I see them all now stressing. 
+                  If you only learned this basic programming, You would surely now be zessing.
+                </p>
+    </section>
+    <section id="section2">
+         <h1>Section 2</h1>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
+
+-->
